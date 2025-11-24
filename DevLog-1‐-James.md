@@ -3,3 +3,5 @@ For Milestone 1, I created a main scene to hold the board where card interaction
 I think we finished/reached our basic goals for game functionality, though for now it is lacking in content. The merge script currently works with a specific card, but we plan to expand it to fit a json of formulas next week. I did playtest these mechanics with a few people, who found them adequate but boring as of now. There are some integral elements missing that are planned for the next milestone, like the formulas and heart system, which will definitely depthen these existing mechanics.
 
 Currently, everything looks very bland but Jessica is already working on the art and dialogue for Sabrina, which will be done by the next milestone. Hopefully, everything will start looking more approachable by then.
+
+<img width="937" height="721" alt="image" src="https://github.com/user-attachments/assets/0ef0b008-fd75-41d1-807f-49e59f7c3a3f" />
