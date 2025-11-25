@@ -4,6 +4,8 @@ We decided for the setting of the game to be cyberpunk and neon with lots of bri
 
 I also worked on the code for combining the cards to initiate a dialogue where it checks for a child and if there is a child, it checks if the is the right card and if it is, then it will go to the dialogue screen. We plan to expand it so it will work with more formulas for milestone 2.
 
+For pair programming, James was writing the code and I helped, we made some changes to the combining mechanism and wrote the day manager script.
+
 **Board Design**
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5fa40cd4-2807-4b7b-b895-bc171985c6ec" />
 
