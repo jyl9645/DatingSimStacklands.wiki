@@ -1,0 +1,8 @@
+For this milestone, I added the json that contains all the formulas for the date cards, implemented card merging, and put in Sabrina’s dialogue. Jessica finished Sabrina’s sprites and is working on Colton.
+
+I think we got most of milestone 2’s goals but we also had to scale back a bit. This included lowering the number of dates per location to just one, pushing back gossip cards, and completing Colton’s sprite for the next Milestone. I realized that the Thanksgiving break took a lot more time away from me than I expected and a lot of time was spent preparing how the character cards were structured and interacted. We also pushed back Sabrina’s restaurant date because we want to put more consideration into how it tests all your knowledge from your previous dates.
+
+Though there are pushbacks, I think we can get back on track for Milestone 3. This is because since Sabrina’s character is working, we can use the same implementation on Colton and cut down time. As for playtests, I went through the dialogue with a friend and they found it fine. The stacking mechanic is clunky but functional which should be fixed when we start polishing. Honestly, all the assets are still clunky as of now because sprites are not to be finished yet, which makes it hard for people to understand what to do and what each card is. I did some quick color coding to make it easier to differentiate between, but still we are waiting for the card sprites.
+
+For our pair programming, I guided Jessica on making the heart system and implementing character date initialization. 
+<img width="555" height="391" alt="image" src="https://github.com/user-attachments/assets/3fc64bc8-91f2-4790-9b8c-de82c596a4b7" />
