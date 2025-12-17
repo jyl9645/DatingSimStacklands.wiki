@@ -1,0 +1,3 @@
+For this week, we mostly focused on juice. I found sound effects and added the scripts to play sounds when picking up, stacking, and combining to make the game feel more tactile. There were some bugs where the audio kept playing whenever the player would hold the card, but that was fixed easily. In addition to finishing the game, I also finished the itch page making sure it also follows the theme of the game. I drew some new artwork for the cover and some borders for each section. I'm not sure how to make James's name appear on the itch even though I have added him as a contributor and made him an admin.
+
+https://alttt-f4.itch.io/cardlit-crush
